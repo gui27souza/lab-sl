@@ -34,3 +34,16 @@
 ---
 
 - Iniciei a exploração das diferenças entre um dialog e uma screen para que eu possa fazer a conversão do IconSelection
+
+# 8/12
+
+- Retomando o projeto agora, por conta do final de semestre na faculdade, provas e outros trabalhos, só consegui voltar a atenção hoje.
+
+- Consegui implementar por completo a nova screen, transpondo o antigo dialog para ela
+
+- Amanhã pretendo documentar todo o processo e detalhes, além de commitar e finalizar minha contribuição, além de começar a escrever o relatrótio final.
+
+- TO-DO:
+    - Commit + comentário no PR
+    - Documentação nas minhas notas pessoais
+    - Iniciar relatório final
